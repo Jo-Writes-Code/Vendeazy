@@ -1,7 +1,7 @@
 // Machine Images
 export const machineImages = [];
 
-export const heroImage = '';
+export const heroImage = "";
 
 // Types
 export interface Machine {
@@ -14,7 +14,7 @@ export interface Machine {
   electricityCost: number;
   revenueTarget: number;
   currentRevenue: number;
-  status: 'active' | 'maintenance' | 'offline';
+  status: "active" | "maintenance" | "offline";
   image: string;
   uptime: number;
   totalTransactions: number;
@@ -47,7 +47,7 @@ export interface Transaction {
   machineId: string;
   product: string;
   timestamp: string;
-  paymentMethod: 'cash' | 'card' | 'mpesa' | 'airtel' | 'tigopesa';
+  paymentMethod: "cash" | "card" | "mpesa" | "airtel" | "tigopesa";
   sellingPrice: number;
   costPrice: number;
   profit: number;
@@ -56,21 +56,21 @@ export interface Transaction {
 export interface MaintenanceLog {
   id: string;
   machineId: string;
-  type: 'refill' | 'service' | 'breakdown' | 'inspection';
+  type: "refill" | "service" | "breakdown" | "inspection";
   date: string;
   description: string;
   technicianName: string;
   technicianPhone: string;
   downtimeHours: number;
   repairCost: number;
-  status: 'completed' | 'in-progress' | 'scheduled';
+  status: "completed" | "in-progress" | "scheduled";
   photos?: string[];
 }
 
 export interface Alert {
   id: string;
-  type: 'stock' | 'maintenance' | 'revenue' | 'security';
-  severity: 'critical' | 'warning' | 'info';
+  type: "stock" | "maintenance" | "revenue" | "security";
+  severity: "critical" | "warning" | "info";
   message: string;
   machineId: string;
   timestamp: string;
@@ -117,19 +117,19 @@ export function formatTZS(amount: number): string {
 }
 
 export function getStatusColor(status: string): string {
-  return 'text-gray-400';
+  return "text-gray-400";
 }
 
 export function getStatusBg(status: string): string {
-  return 'bg-gray-500/20 text-gray-400 border-gray-500/30';
+  return "bg-gray-500/20 text-gray-400 border-gray-500/30";
 }
 
 export function getSeverityColor(severity: string): string {
-  return 'bg-gray-500/20 text-gray-400 border-gray-500/30';
+  return "bg-gray-500/20 text-gray-400 border-gray-500/30";
 }
 
 export function getPaymentIcon(method: string): string {
-  return 'CircleDollarSign';
+  return "CircleDollarSign";
 }
 
 export function getPaymentLabel(method: string): string {
